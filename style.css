@@ -1,0 +1,70 @@
+@font-face {
+  font-family: "Gotham Black";
+  src: 
+	   url("Gotham-font-family/Gotham/Gotham-Light.otf") format("opentype")
+	   url("Gotham-font-family/Gotham/Gotham-Medium.otf") format("opentype")
+	   url("Gotham-font-family/Gotham/Gotham-Medium.otf") format("opentype")
+	   url("Gotham-font-family/Gotham/Gotham-Book.otf") format("opentype")
+	   url("Gotham-font-family/Gotham/Gotham-Black.otf") format("opentype")
+  font-weight: 900;
+  font-style: normal;
+}
+
+body {
+  font-family: "Gotham Black", Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.container {
+  max-width: 600px;
+}
+
+h1 {
+  font-size: 48px;
+  font-weight: 900;
+  color: #1a4cff; /* Bright blue */
+  margin-bottom: 20px;
+}
+
+p {
+  font-family: "Gotham Book", Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #333;
+  margin: 8px 0;
+  line-height: 1.5;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #d4ff3b; /* Neon green */
+  color: #1a4cff; /* Blue text */
+  font-weight: bold;
+  font-size: 18px;
+  border: none;
+  border-radius: 50px;
+  padding: 12px 30px;
+  margin-top: 25px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #c1f534;
+}
+
+.btn span {
+  margin-left: 8px;
+  font-size: 20px;
+  
+  
+}

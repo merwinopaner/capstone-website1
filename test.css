@@ -1,0 +1,106 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Gotham", sans-serif;
+  background-color: #ffffff;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main container */
+.question-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 90%;
+  max-width: 1200px;
+  position: relative;
+}
+
+/* Question content centered */
+.question-content {
+  text-align: center;
+  flex-grow: 1;
+}
+
+.question-content h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #223C3B;
+  margin-bottom: 40px;
+}
+
+/* Answer buttons */
+.answer-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.answer-btn {
+  background-color: #D5FF7E;
+  border: none;
+  border-radius: 50px;
+  padding: 15px 45px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #223C3B;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.answer-btn:hover {
+  background-color: #c4f26e;
+  transform: scale(1.05);
+}
+
+/* Navigation arrows */
+.nav-btn {
+  background-color: #223C3B;
+  color: #ffffff;
+  border: none;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 24px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.nav-btn:hover {
+  background-color: #2d524e;
+  transform: scale(1.1);
+}
+
+/* Position left and right buttons */
+.left-btn {
+  position: absolute;
+  left: 0;
+}
+
+.right-btn {
+  position: absolute;
+  right: 0;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .question-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .left-btn, .right-btn {
+    position: static;
+  }
+
+  .answer-buttons {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
